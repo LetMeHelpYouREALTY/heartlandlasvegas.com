@@ -129,8 +129,8 @@ const byPath: Record<string, PlaceDrive> = {
   },
   "/security-policy": {
     place: "privacy questions",
-    driveMinutes: "email or office visit",
-    note: "Data and showing-access questions are handled at our office; we do not collect listing keys by unsecured email.",
+    driveMinutes: "email or a booked call",
+    note: "Data and showing-access questions are handled by Dr. Jan directly; we do not collect listing keys by unsecured email.",
   },
   "/listings": {
     place: "live MLS search follow-up",
@@ -250,13 +250,9 @@ export default function OfficeProximity({ path }: OfficeProximityProps) {
   return (
     <aside className="max-w-4xl mx-auto mb-16 rounded-xl border border-slate-200 bg-slate-50 p-6 md:p-8">
       <h2 className="text-2xl font-bold text-slate-900 mb-3">
-        Drive time from our office to {row.place}
+        Next step for {row.place}
       </h2>
-      <p className="text-slate-700 mb-4">
-        Showings start from our Berkshire Hathaway HomeServices Nevada
-        Properties office. Typical drive to {row.place} is {row.driveMinutes}.{" "}
-        {row.note}
-      </p>
+      <p className="text-slate-700 mb-4">{row.note}</p>
       <p className="text-sm text-slate-600 mb-4">
         Berkshire Hathaway HomeServices Nevada Properties · License
         S.0197614.LLC. Hours: Mon–Fri 9am–6pm, Sat 10am–4pm, Sunday by

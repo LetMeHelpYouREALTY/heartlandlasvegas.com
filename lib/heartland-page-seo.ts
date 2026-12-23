@@ -265,7 +265,7 @@ export const heartlandPageSeo = {
     path: "/contact",
     title: `Contact Dr. Jan Duffy | Heartland Cottages`,
     description:
-      "Contact Dr. Jan Duffy about finding a home at Heartland Cottages, North Las Vegas — message form, Calendly showing and buyer consultation, office NAP matching Berkshire Hathaway HomeServices Nevada Properties.",
+      "Contact Dr. Jan Duffy about finding a home at Heartland Cottages, North Las Vegas — message form, Calendly showing and buyer consultation with Berkshire Hathaway HomeServices Nevada Properties.",
     keywords: [
       ...baseKeywords,
       "contact Dr. Jan Duffy Heartland",

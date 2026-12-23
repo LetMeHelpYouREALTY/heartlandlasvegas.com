@@ -249,7 +249,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
   ],
   "/security-policy": [
     {
-      h2: "Lockbox, showing logs, and wire instructions stay at our office — not unsecured email",
+      h2: "Lockbox codes, showing logs, and wire instructions never go by unsecured email",
       body: "Report security@heyberkshire.com or use the contact form at /contact. Desk reply within 48 hours. We do not collect listing keys by open email.",
       pins: [
         {
@@ -257,8 +257,8 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
           note: "Written reports. Include steps to reproduce. Do not send listing keys or wire changes on this thread.",
         },
         {
-          name: "Client CTA",
-          note: ". Do not swap with office/GBP .",
+          name: "Reach Dr. Jan",
+          note: "Use the contact form at /contact or book a call.",
         },
         {
           name: "48-hour desk reply",
@@ -266,7 +266,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
         },
         {
           name: "License S.0197614.LLC",
-          note: "Dr. Jan Duffy, BHHS Nevada Properties. Showing access questions stay at this pin.",
+          note: "Dr. Jan Duffy, BHHS Nevada Properties. Showing access questions go straight to Dr. Jan.",
         },
       ],
     },
@@ -280,7 +280,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
         },
         {
           name: "Monitoring",
-          note: "Sentry, Vercel Analytics, automated scans. Alerts are reviewed at our office.",
+          note: "Sentry, Vercel Analytics, automated scans. Alerts are reviewed when they come in.",
         },
         {
           name: "Data",
@@ -288,7 +288,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
         },
         {
           name: "Compliance named",
-          note: "Fair Housing Act, Nevada brokerage rules, WCAG 2.1. Office/GBP .",
+          note: "Fair Housing Act, Nevada brokerage rules, WCAG 2.1.",
         },
       ],
     },
@@ -310,17 +310,17 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
         },
         {
           name: "Responsible disclosure",
-          note: "Good-faith reports get a 48-hour reply. Credit if you ask. Office/GBP .",
+          note: "Good-faith reports get a 48-hour reply. Credit if you ask.",
         },
       ],
     },
     {
-      h2: "Padlock on heyberkshire.com, then the office pin — phishing stays off this file",
+      h2: "Check for the padlock on heyberkshire.com — phishing stays off this file",
       body: "Confirm the domain and HTTPS before you send documents. Email homes@heyberkshire.com. Use the contact form at /contact. Do not change wiring from a text that is not this number.",
       pins: [
         {
           name: "Correct domain",
-          note: "heyberkshire.com with the padlock. Maps pin is our office.",
+          note: "heyberkshire.com with the padlock.",
         },
         {
           name: "Out of scope",
@@ -331,8 +331,8 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
           note: "homes@heyberkshire.com. Never listing keys or off-platform wire instructions.",
         },
         {
-          name: "Walk-in",
-          note: "Bring the question to our office. Contact via /contact. Office/GBP .",
+          name: "Questions",
+          note: "Send the question through /contact or book a call.",
         },
       ],
     },

@@ -290,12 +290,11 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
       "Use the contact form at /contact. We will not send you to a generic city page—each service has its own interior and next-step CTA.",
   },
   "/security-policy": {
-    h2: "Showing access and data questions stay at our office",
-    body: "Privacy, lockbox, and showing-access questions are handled at the office. We do not collect listing keys by unsecured email.",
+    h2: "Showing access and data questions go straight to Dr. Jan",
+    body: "Privacy, lockbox, and showing-access questions are handled by Dr. Jan directly. We do not collect listing keys by unsecured email.",
     facts: [
       "Email homes@heyberkshire.com for written policy questions",
-      "Office  matches GBP · CTA ",
-      "",
+      "Use the contact form at /contact or book a call",
     ],
     h3: "What we will not do",
     h3Body:

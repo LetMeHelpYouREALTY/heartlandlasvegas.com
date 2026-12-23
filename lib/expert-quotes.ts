@@ -137,9 +137,9 @@ export const expertQuotes: Record<string, ExpertQuoteCopy> = {
       "Each service meeting starts at our office so MLS, showing routes, and HOA packets use the same west-valley start. Use the contact form at /contact. Do not split the file across three offices.",
   },
   "/security-policy": {
-    h2: "Showing access stays at our office, not unsecured email",
+    h2: "Showing access questions never go by unsecured email",
     quote:
-      "We do not collect listing keys by open email. Data and lockbox questions are handled at our office. Use the contact form at /contact. License S.0197614.LLC.",
+      "We do not collect listing keys by open email. Data and lockbox questions come straight to me. Use the contact form at /contact. License S.0197614.LLC.",
   },
   "/listings": {
     h2: "Save the RealScout results, then we sequence the tour",
