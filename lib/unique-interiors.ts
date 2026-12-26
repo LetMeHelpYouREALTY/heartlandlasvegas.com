@@ -295,6 +295,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
     facts: [
       "Email homes@heyberkshire.com for written policy questions",
       "Use the contact form at /contact or book a call",
+      "Listing keys and wire details never go by plain email",
     ],
     h3: "What we will not do",
     h3Body:
