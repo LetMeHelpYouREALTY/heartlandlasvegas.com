@@ -127,7 +127,7 @@ export const heartlandInternalLinks: Record<
     {
       href: "/tule-springs-area-guide",
       label: "Tule Springs area guide",
-      blurb: "Parks and commute context for families.",
+      blurb: "Parks and commute context.",
     },
     {
       href: "/buyers",
